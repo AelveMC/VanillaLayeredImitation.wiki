@@ -17,6 +17,7 @@ NOTE: The following names are completely arbitrary and have no meaning inside th
 
 
 ------- Installation ----------
+
 To add it to a new world, simply drop it under the "Data Packs" option.
 To add it to an existing world, put it in your datapacks folder, then restart your world. The "/reload" command does not work.
 
