@@ -1,5 +1,7 @@
 My attempt at recreating the default overworld with the 1.16+ custom generation tools.
 
+Can be used in both **1.16** and **1.17**
+
 Despite my best efforts this will not be a perfect recreation. The vanilla_layered system is simply too complicated compared to the multi_noise system.
 Aspects such as rarity, distribution, and consistency of biomes may not be ideal.
 With this in mind, I hope this is convincing enough for the purposes of adding custom biomes onto the vanilla biome set.
@@ -16,8 +18,7 @@ NOTE: The following names are completely arbitrary and have no meaning inside th
 >"offset" has no common features. Use this to make biomes smaller and rarer.
 
 
-------- Installation ----------
-
+## Installation
 To add it to a new world, simply drop it under the "Data Packs" option.
 To add it to an existing world, put it in your datapacks folder, then restart your world. The "/reload" command does not work.
 
