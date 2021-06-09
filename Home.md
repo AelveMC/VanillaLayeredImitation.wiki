@@ -1,4 +1,4 @@
-My attempt at recreating the default overworld with the 1.16+ custom generation tools.
+My attempt at imitating the default overworld with the 1.16+ custom generation tools.
 
 Can be used in both **1.16** and **1.17**
 
@@ -9,7 +9,7 @@ With this in mind, I hope this is convincing enough for the purposes of adding c
 When adding new biomes some things to keep in mind for noise values:
 NOTE: The following names are completely arbitrary and have no meaning inside the game.
 
-> "temperature" and "humidity" are the main way of controlling where in relation to the other biomes the new one will generate. Almost all land biomes fall on this 2D grid. An exception is jungles, which use altitude. 
+> "temperature" and "humidity" are the main way of controlling where in relation to the other biomes the new one will generate. Almost all land biomes fall on this 2D grid. An exception is jungles, which use altitude. When adding new biomes make sure your values aren't conflicting with the current ones.
 
 > "altitude" mostly controls oceans. It is also used for some islands and the jungle.
 
