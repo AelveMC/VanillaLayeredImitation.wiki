@@ -7,8 +7,8 @@ Aspects such as rarity, distribution, and consistency of biomes may not be ideal
 With this in mind, I hope this is convincing enough for the purposes of adding custom biomes onto the vanilla biome set.
 
 When adding new biomes some things to keep in mind for noise values:
-NOTE 1: The following names are completely arbitrary and have no meaning inside the game.
-NOTE 2: When adding new biomes make sure your values aren't conflicting with the current ones - this is just how multi_noise works
+- NOTE 1: The following names are completely arbitrary and have no meaning inside the game.
+- NOTE 2: When adding new biomes make sure your values aren't conflicting with the current ones - this is just how multi_noise works
 
 > "temperature" and "humidity" are the main way of controlling where in relation to the other biomes the new one will generate. Almost all land biomes fall on this 2D grid. An exception is jungles, which use altitude.
 
